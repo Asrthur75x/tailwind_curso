@@ -1,0 +1,17 @@
+@import url("https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
+@import "tailwindcss";
+
+@theme {
+  /*colores*/
+  --color-primary: #ceecff;
+
+  /* Breakpoints: tamaño de pantalla */
+  --breakpoint-xs: 350px;
+
+  /* fuentes */
+  --font-sans: "roboto", sans-serif;
+}
+
+.social-button {
+  @apply p-2 size-10 xs:size-12 flex items-center justify-center rounded-full hover:scale-110 transition-transform;
+}
